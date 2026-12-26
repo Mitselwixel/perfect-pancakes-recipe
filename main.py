@@ -8,6 +8,7 @@ leaveners with the acid that activates the soda, whipped whites for
 lift, a short rest, the pan heat, and the bubble cue for flipping.
 Its closing trick is the one home cooks most often break: leave the
 lumps alone and never press the pancake, so the steam can lift it.
+The whipped whites go in last, folded gently, for the same reason.
 """
 
 import os
